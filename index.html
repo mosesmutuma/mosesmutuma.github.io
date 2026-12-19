@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moses Mutuma – ICT Officer and Systems Developer</title>
+<meta name="claude:search" content="A one-page personal portfolio website for an ICT professional in Kenya, like an online CV or resume site. Visitors read about him, see web systems he built with a status tracker for each, a timeline of work experience, skills and education, and send a message through a contact form. Ice-blue and deep ink design with a large portrait, sticky navigation and a dark mode.">
+<meta name="description" content="Moses Mutuma, ICT officer and systems developer in Kenya: end-user support, networks and PHP/MySQL web systems. BSc Information Technology, Mount Kenya University.">
+<meta name="theme-color" content="#06222e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moses Mutuma – ICT Officer and Systems Developer">
+<meta property="og:description" content="ICT support, networks and web systems. Open to ICT roles in the public and private sector.">
+<meta property="og:image" content="images/moses-mutuma.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306222e'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23dff1f7' text-anchor='middle'%3EMM%3C/text%3E%3Ccircle cx='51' cy='15' r='5' fill='%23ff2e7e'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Moses Mutuma","jobTitle":"ICT Officer and Systems Developer","email":"mailto:mosesmutuma709@gmail.com","telephone":"+254757138067","address":{"@type":"PostalAddress","addressCountry":"KE"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Mount Kenya University"},"knowsAbout":["ICT support","Computer networking","PHP","MySQL","Web systems development","e-Government services"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--bg2:light-dark(#eef8fb,#0a2b39);--ink:light-dark(#06222e,#e6f5fa);--soft:light-dark(#3d5a66,#9fc3cf);--card:light-dark(#ffffff,#0c3242);--line:light-dark(#bcdce6,#1d4a5c);--acc:#ff2e7e;--acc2:light-dark(#d81b63,#ff5c9a);--band:#06222e;--bandink:#dff1f7;--ok:light-dark(#0e7a4f,#4fd69c);--wait:light-dark(#9a5b00,#ffb547);--r:20px;--sh:0 1px 2px rgb(6 34 46/.06),0 12px 32px -12px rgb(6 34 46/.18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,48px)}
+.sub{color:var(--soft);max-width:42em;margin:14px 0 40px;font-size:17.5px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,112px) 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 10px 24px -10px rgb(255 46 126/.7)}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:20}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.sc{border-color:var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:600 19px "Space Grotesk",sans-serif;text-decoration:none}
+.logo i{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--bg);font-style:normal;font-size:15px;position:relative}
+.logo i::after{content:"";position:absolute;top:-3px;right:-3px;width:10px;height:10px;border-radius:50%;background:var(--acc);border:2px solid var(--bg)}
+#nav{display:flex;gap:2px;align-items:center}
+#nav a{text-decoration:none;padding:9px 13px;border-radius:999px;font-size:15px;font-weight:500;color:var(--soft);transition:color .2s,background .2s}
+#nav a:hover{color:var(--ink)}
+#nav a.on{color:var(--ink);background:var(--card);box-shadow:var(--sh)}
+#nav a.hire{background:var(--ink);color:var(--bg);margin-left:8px}
+#menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+@media(max-width:860px){#menu{display:grid;place-items:center}#nav{position:absolute;top:68px;left:12px;right:12px;flex-direction:column;align-items:stretch;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);display:none}#nav.open{display:flex}#nav a{padding:13px 16px}#nav a.hire{margin:6px 0 0;text-align:center}}
+</style>
+<div id="bar"></div>
+<header id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>MM</i>Moses Mutuma</a>
+    <button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#systems">Systems</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="hire" href="#contact">Contact me</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:clamp(36px,6vw,72px) 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000 30%,transparent);-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent);opacity:.7}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:end}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:var(--card);box-shadow:var(--sh);font-size:14px;font-weight:600;margin-bottom:22px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ok);position:relative}
+.dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:1}to{transform:scale(1.6);opacity:0}}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.03em;font-weight:700}
+.role{font:500 clamp(20px,2.4vw,26px) "Space Grotesk",sans-serif;margin:14px 0 16px}
+.role em{font-style:normal;color:var(--acc2)}
+.lead{color:var(--soft);max-width:35em;margin:0 0 30px;font-size:17.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:clamp(36px,5vw,64px)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.stat strong{display:block;font:700 clamp(24px,3vw,32px) "Space Grotesk",sans-serif;line-height:1.1}
+.stat span{font-size:14px;color:var(--soft)}
+.photo{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.photo::before{content:"";position:absolute;left:6%;right:0;bottom:0;top:14%;background:var(--ink);border-radius:32px 32px 0 0}
+.photo::after{content:"";position:absolute;right:-24px;top:2%;width:120px;height:120px;border-radius:50%;background:var(--acc);opacity:.9}
+.photo img{position:relative;z-index:1;width:90%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:26px 26px 0 0;display:block}
+.badge{position:absolute;z-index:2;background:var(--card);color:var(--ink);box-shadow:var(--sh);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:10px}
+.badge b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--bg);font-size:16px}
+.b1{left:-4px;bottom:22%}.b2{right:2%;bottom:7%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:430px;width:100%;margin:0 auto}.photo::after{right:-10px;width:80px;height:80px}}
+@media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stat:last-child{grid-column:1/-1}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="avail"><span class="dot"></span>Open to ICT roles, public and private sector</span>
+      <h1>Moses Mutuma</h1>
+      <p class="role">ICT Officer <em>&amp;</em> Systems Developer</p>
+      <p class="lead">I keep offices running on technology. I support users, set up networks and equipment, and build web systems that move everyday work off paper. I'm currently with the ICT department at the Northern Water Works Development Agency through the Public Service Commission internship programme.</p>
+      <div class="cta">
+        <a class="btn main" href="#contact">Let's work together <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="Moses_Mutuma_CV.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download CV</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>BSc IT</strong><span>Second Class Upper</span></div>
+        <div class="stat"><strong>3</strong><span>web systems built solo</span></div>
+        <div class="stat"><strong>6</strong><span>roles across ICT and services</span></div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="images/moses-mutuma.jpg" alt="Portrait of Moses Mutuma in graduation gown and cap" width="640" height="640">
+      <span class="badge b1"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></b>Mount Kenya University</span>
+      <span class="badge b2"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></b>ICT support · Web systems</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.dark{background:var(--band);color:var(--bandink)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.about .big{font:500 clamp(22px,2.6vw,28px)/1.35 "Space Grotesk",sans-serif;margin:0 0 22px}
+.about .big em{font-style:normal;color:#ff5c9a}
+.about p{margin:0 0 16px;max-width:40em;color:#b9d7e1}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.val{border:1px solid #1d4a5c;border-radius:16px;padding:16px}
+.val b{display:block;color:#fff;margin-bottom:4px;font-family:"Space Grotesk",sans-serif;font-size:17px}
+.val span{font-size:14.5px;color:#9fc3cf}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.vals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dark about" id="about">
+  <div class="wrap">
+    <h2 class="rv">About me</h2>
+    <div class="rv">
+      <p class="big">I enjoy the practical side of technology: fixing what's broken, connecting what's disconnected, and <em>turning slow manual work into simple systems people actually use.</em></p>
+      <p>At the Northern Water Works Development Agency in Garissa, I work with the ICT team supporting staff on hardware, software, printers and the network. On my own initiative, I've also designed and built three web systems for the department.</p>
+      <p>Before that I spent two years at busy cyber service centres in Juja and Thika. There I repaired computers, set up software, and helped members of the public through KRA, NTSA and e-Citizen services. It taught me to work fast, stay accurate and explain technical things in plain language.</p>
+      <div class="vals">
+        <div class="val"><b>Reliable support</b><span>Calm, quick fixes that keep people working.</span></div>
+        <div class="val"><b>Builder's mindset</b><span>I see a paper process and design the system for it.</span></div>
+        <div class="val"><b>Public service</b><span>Comfortable with government processes and portals.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);box-shadow:var(--sh);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(22px,4vw,52px);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.kind{font-size:13.5px;font-weight:600;color:var(--soft);background:var(--bg);padding:4px 11px;border-radius:999px}
+.st{font-size:13.5px;font-weight:700;padding:4px 11px;border-radius:999px;display:inline-flex;align-items:center;gap:7px}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.st.dev{color:var(--acc2);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.st.wait{color:var(--wait);background:color-mix(in srgb,var(--wait) 14%,transparent)}
+.card h3{font-size:clamp(23px,2.6vw,28px);margin-bottom:10px}
+.card p{margin:0 0 16px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 22px;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:500}
+.track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.track li{font-size:13px;font-weight:600;color:var(--soft)}
+.track li::before{content:"";display:block;height:6px;border-radius:6px;background:var(--line);margin-bottom:8px}
+.track li.done::before{background:var(--ok)}
+.track li.now::before{background:linear-gradient(90deg,var(--acc) 55%,var(--line) 55%)}
+.track li.now{color:var(--ink)}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s;position:relative}
+.flow li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;padding:13px 16px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+.flow li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--bg);font:700 16px "Space Grotesk",sans-serif}
+.flow b{display:block;font-weight:600}
+.flow span{font-size:14.5px;color:var(--soft)}
+.credit{display:flex;gap:14px;align-items:flex-start;margin-top:26px;padding:18px 20px;border-radius:18px;border:1px dashed var(--line);color:var(--soft);font-size:15px}
+.credit b{color:var(--ink)}
+@media(max-width:900px){.card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="systems">
+  <div class="wrap">
+    <h2 class="rv">Systems I've built</h2>
+    <p class="sub rv">I designed, coded and tested these three web systems on my own, in support of the ICT department at the Northern Water Works Development Agency. Each one takes a day-to-day task off paper, and each is shown here as the process it supports.</p>
+    <div class="proj" id="proj"></div>
+    <div class="credit rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>With thanks to the NWWDA ICT team</b> for the day-to-day insight into how the department works, which shaped what these systems needed to do. These are internal agency systems, so their screens and data are not shown publicly.</span></div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;display:grid;gap:18px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.6vw,28px)}
+.job::before{content:"";position:absolute;left:-31px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.job.now::before{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 22%,transparent)}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-bottom:12px}
+.job h3{font-size:21px}
+.org{color:var(--soft);margin:3px 0 0;font-size:15.5px}
+.when{font-size:14px;font-weight:600;color:var(--soft);white-space:nowrap}
+.now .when{color:var(--acc2)}
+.job ul{margin:0;padding-left:20px;display:grid;gap:5px}
+.job ul.chips{display:flex;padding:0;margin:14px 0 0;gap:8px}
+</style>
+<section id="experience" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="rv">Experience</h2>
+    <p class="sub rv">From hospital networks and busy cyber centres to a government water agency: hands-on ICT work with real users every day.</p>
+    <div class="tl" id="xp"></div>
+  </div>
+</section>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:16px}
+.sk{border:1px solid #1d4a5c;border-radius:20px;padding:24px;background:#0a2b39}
+.sk .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#ff2e7e;color:#fff;margin-bottom:16px}
+.sk h3{font-size:20px;margin-bottom:14px;color:#fff}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{font-size:14px;padding:5px 12px;border-radius:999px;background:#06222e;border:1px solid #1d4a5c;color:#dff1f7}
+.langs{margin-top:28px;font-size:15px;color:#9fc3cf}
+</style>
+<section class="dark" id="skills">
+  <div class="wrap">
+    <h2 class="rv">Skills</h2>
+    <p class="sub rv" style="color:#9fc3cf">What I bring to an ICT team on day one.</p>
+    <div class="sgrid" id="sk"></div>
+    <p class="langs rv">Languages: English (fluent) and Kiswahili (fluent).</p>
+  </div>
+</section>
+
+<style>
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.deg{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px}
+.deg .ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--ink);color:var(--bg)}
+.deg h3{font-size:22px;margin-bottom:6px}
+.deg p{margin:0;color:var(--soft)}
+.hl{display:inline-block;color:var(--acc2);font-weight:700;margin-bottom:4px}
+.edu figure{margin:0;position:relative;justify-self:center;max-width:360px;width:100%}
+.edu img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:24px;display:block;box-shadow:var(--sh)}
+.edu figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(8px);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600}
+@media(max-width:780px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="edu" id="education">
+  <div class="wrap">
+    <div>
+      <h2 class="rv">Education</h2>
+      <div class="deg rv">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
+        <div>
+          <span class="hl">Second Class Honours, Upper Division</span>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p>Mount Kenya University, Thika · 2019 – 2023. Conferred on 4th August, 2023.</p>
+        </div>
+      </div>
+      <div class="deg rv">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></span>
+        <div>
+          <h3>Kenya Certificate of Secondary Education</h3>
+          <p>St. Paul's High School, Isiolo · 2015 – 2018</p>
+        </div>
+      </div>
+    </div>
+    <figure class="rv">
+      <img src="images/graduation.jpg" alt="Moses Mutuma at his graduation, holding his degree scroll" width="900" height="1350">
+      <figcaption>Graduation, Mount Kenya University, 2023</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--band);color:var(--bandink);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--acc);opacity:.18;filter:blur(90px);left:-160px;top:-160px}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.contact h2{margin-bottom:16px}
+.contact .intro{margin:0 0 26px;max-width:30em;color:#b9d7e1;font-size:17.5px}
+.ways{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.way{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px;border:1px solid #1d4a5c;border-radius:18px;background:#0a2b39}
+.way .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#ff2e7e;color:#fff}
+.way small{display:block;color:#9fc3cf;font-size:13.5px}
+.way a,.way span.v{font-weight:600;font-size:16.5px;text-decoration:none;overflow-wrap:anywhere}
+.copy{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #1d4a5c;background:none;color:#dff1f7;font:600 14px Inter,sans-serif;cursor:pointer}
+.copy:hover{background:#06222e}
+form{background:var(--card);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgb(0 0 0/.5)}
+form h3{font-size:22px}
+label{font-weight:600;font-size:14.5px;display:grid;gap:7px}
+input,textarea{font:16px Inter,sans-serif;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent)}
+input.bad,textarea.bad{border-color:#e0245e}
+textarea{min-height:150px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.hp{position:absolute;left:-9999px}
+.fb{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+#status{margin:0;font-weight:600;font-size:15px}
+#status.ok{color:var(--ok)}#status.err{color:#e0245e}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+@media(max-width:860px){.contact .wrap,.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Let's talk</h2>
+      <p class="intro">Hiring for an ICT role, need a system built, or want to know more about my work? Send a message and it comes straight to my inbox. I usually reply within a day.</p>
+      <ul class="ways">
+        <li class="way"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>Email</small><a href="mailto:mosesmutuma709@gmail.com">mosesmutuma709@gmail.com</a></div><button class="copy" type="button" data-copy="mosesmutuma709@gmail.com">Copy</button></li>
+        <li class="way"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Phone / WhatsApp</small><a href="tel:+254757138067">+254 757 138 067</a></div><button class="copy" type="button" data-copy="+254757138067">Copy</button></li>
+        <li class="way"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Location</small><span class="v">Kenya, open to roles countrywide</span></div></li>
+      </ul>
+    </div>
+    <form id="form" action="https://api.web3forms.com/submit" method="POST" novalidate class="rv">
+      <h3>Send a message</h3>
+      <!-- Paste your free Web3Forms access key below (get it at web3forms.com using your Gmail) -->
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New message from your website">
+      <input type="hidden" name="from_name" value="Moses Mutuma website">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="row">
+        <label for="f-name">Your name<input id="f-name" name="name" required autocomplete="name"></label>
+        <label for="f-email">Your email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label for="f-topic">Subject<input id="f-topic" name="topic" required placeholder="e.g. ICT Officer vacancy"></label>
+      <label for="f-msg">Message<textarea id="f-msg" name="message" required placeholder="Tell me a little about the role or project"></textarea></label>
+      <div class="fb">
+        <button class="btn main" type="submit" id="send">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#021821;color:#9fc3cf;padding:30px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+#up{position:fixed;right:18px;bottom:18px;z-index:9;width:48px;height:48px;border-radius:50%;border:0;background:var(--acc);color:#fff;box-shadow:0 10px 24px -8px rgb(255 46 126/.7);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s}
+#up.show{opacity:1;pointer-events:auto;transform:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:30}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Moses Mutuma · ICT Officer &amp; Systems Developer</span>
+    <nav aria-label="Footer"><a href="#about">About</a><a href="#systems">Systems</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+<button id="up" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const stages=["Development","Approval","Hosting"];
+const projects=[
+  {name:"Reception Management System",kind:"Visitor management",status:"dev",label:"In development",at:0,
+   text:"Digitises the visitors' book at reception, with a visitor self-registration option and a staff directory shared with the inventory system.",
+   stack:["PHP","MySQL","Self-registration","Admin dashboard"],
+   flow:[["Visitor checks in","At the desk or through self-registration"],["Host is identified","Picked from the staff directory"],["Visit is logged","Time in, purpose and time out"],["Searchable records","Replaces the paper visitors' book"]]},
+  {name:"ICT Incident & Request System",kind:"Helpdesk",status:"wait",label:"Awaiting approval",at:1,
+   text:"Gives staff at Maji House, Garissa, and the Isiolo office one place to report ICT problems and request routine services, so nothing gets lost in phone calls or corridors.",
+   stack:["PHP","MySQL","Email notifications","Staff accounts"],
+   flow:[["Staff log a ticket","Department, reporter and the issue or service needed"],["ICT team picks it up","The ticket is assigned and tracked to completion"],["Email updates","The reporter is notified as the ticket progresses"],["Resolved and recorded","A history the ICT team can report on"]]},
+  {name:"ICT Inventory Management System",kind:"Asset management",status:"wait",label:"Awaiting approval",at:1,
+   text:"Designed to replace paper registers for the agency's ICT equipment. Every computer, printer and device is registered, issued to a named officer and traceable.",
+   stack:["PHP","MySQL","Asset register","Issuance tracking"],
+   flow:[["Register equipment","Details and identifiers for each device"],["Issue to staff","Record who holds which equipment"],["Track and update","Returns, transfers and condition"],["Accurate records","A ready inventory for audits and planning"]]}
+];
+$('proj').innerHTML=projects.map(p=>`
+  <article class="card rv">
+    <div>
+      <div class="top"><span class="st ${p.status}">${esc(p.label)}</span><span class="kind">${esc(p.kind)}</span></div>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.text)}</p>
+      <ul class="chips">${p.stack.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+      <ol class="track" aria-label="Project status">${stages.map((s,i)=>`<li class="${i<p.at?'done':i===p.at?'now':''}">${esc(s)}${i<p.at?' ✓':i===p.at?' · now':''}</li>`).join('')}</ol>
+    </div>
+    <ol class="flow" aria-label="How it works">${p.flow.map(([b,s])=>`<li><div><b>${esc(b)}</b><span>${esc(s)}</span></div></li>`).join('')}</ol>
+  </article>`).join('');
+
+const jobs=[
+  {now:1,when:"Jan 2026 – Present",title:"ICT Officer (Intern), Public Service Commission Internship",org:"Northern Water Works Development Agency · Garissa",
+   pts:["Provide first-line ICT support to staff at Maji House, Garissa: computers, printers, software, email and network connectivity.","Work with the ICT team on setting up, maintaining and keeping track of the agency's ICT equipment.","Independently designed and developed three web systems for the ICT department: helpdesk, ICT inventory and reception management.","Support other departments with official correspondence and photo inspection reports for water projects.","Support the rollout of digital government services and internal data management."],
+   tags:["End-user support","Networking","Systems development"]},
+  {when:"May 2025 – Dec 2025",title:"Cyber Attendant, ICT & e-Government Services",org:"Kingstar Cyber · Juja",
+   pts:["Ran the centre's day-to-day ICT services, serving a steady flow of walk-in clients.","Diagnosed and repaired computer hardware faults; installed operating systems, drivers and software.","Processed KRA iTax and eTIMS, e-Citizen and NTSA services, and guided clients through online job and university applications.","Typed, formatted, printed and scanned documents for clients."],
+   tags:["Hardware repair","e-Citizen","Customer service"]},
+  {when:"Jan 2024 – Apr 2025",title:"Cyber Attendant, ICT & e-Government Services",org:"Faibanet Cyber · Thika",
+   pts:["Installed and configured operating systems, drivers and Microsoft Office.","Handled KRA PIN registration and eTIMS compliance, NTSA inspection booking, vehicle transfers and driving licence renewals.","Processed passport applications and business registrations.","Troubleshot computer and network issues, and handled customer payments."],
+   tags:["KRA","NTSA","Troubleshooting"]},
+  {when:"Nov 2023 – Dec 2023",title:"Sales Agent",org:"Twiga Foods Limited · Thika",
+   pts:["Promoted products to retail clients and registered new customers on the company's system.","Handled customer enquiries and resolved concerns."],
+   tags:["Client relations"]},
+  {when:"Jun 2023 – Aug 2023",title:"Intern, Dividend Cheque Printing",org:"Equity Centre Headquarters · Nairobi",
+   pts:["Printed, sorted and dispatched dividend cheques securely and accurately to designated postal offices."],
+   tags:["Accuracy","Confidentiality"]},
+  {when:"Jun 2022 – Aug 2022",title:"ICT Attachee",org:"Maua Methodist Hospital · Meru",
+   pts:["Designed and set up a network backbone, switches and Wi-Fi access points.","Installed and maintained hardware, software and CCTV networks.","Supported hospital staff with IT issues and did data entry for surveys."],
+   tags:["Network setup","CCTV","IT support"]}
+];
+$('xp').innerHTML=jobs.map(j=>`
+  <article class="job rv${j.now?' now':''}">
+    <div class="jh"><div><h3>${esc(j.title)}</h3><p class="org">${esc(j.org)}</p></div><span class="when">${esc(j.when)}</span></div>
+    <ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+    <ul class="chips">${j.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+  </article>`).join('');
+
+const ic={
+ sup:'<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/>',
+ net:'<rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-2h14v2"/>',
+ dev:'<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
+ gov:'<path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M12 3 3 8h18z"/>',
+ tool:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>'
+};
+const skills=[
+  ["sup","Support and helpdesk",["End-user support","Hardware troubleshooting","Software installation","Printer and device setup","Helpdesk ticketing"]],
+  ["net","Networks and infrastructure",["LAN setup","Switches","Wi-Fi access points","CCTV networks","Windows","Linux"]],
+  ["dev","Systems development",["PHP","MySQL","HTML","CSS","JavaScript","XAMPP"]],
+  ["gov","e-Government services",["KRA iTax","eTIMS","e-Citizen","NTSA TIMS","Business Registration"]],
+  ["tool","Office and design tools",["Microsoft Word","Excel","Access","PowerPoint","AutoCAD (2D)"]]
+];
+$('sk').innerHTML=skills.map(([k,h,l])=>`<div class="sk rv"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg></span><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+$('yr').textContent=new Date().getFullYear();
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* active nav link */
+const links=[...document.querySelectorAll('#nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id&&!a.classList.contains('hire')))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+
+/* mobile menu */
+const menu=$('menu'),nav=$('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+
+/* scroll progress, header shadow, back to top */
+const bar=$('bar'),hdr=$('hdr'),up=$('up');
+const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';hdr.classList.toggle('sc',h.scrollTop>8);up.classList.toggle('show',h.scrollTop>700)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+up.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+/* toast + copy */
+const toast=$('toast');let tt;
+const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200)};
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);say('Copied: '+b.dataset.copy)}catch(e){say(b.dataset.copy)}}));
+
+/* contact form */
+const form=$('form'),status=$('status'),send=$('send');
+form.querySelectorAll('[required]').forEach(f=>f.addEventListener('input',()=>f.classList.remove('bad')));
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  let ok=true;form.querySelectorAll('[required]').forEach(f=>{const v=f.checkValidity()&&f.value.trim();f.classList.toggle('bad',!v);if(!v)ok=false});
+  if(!ok){status.className='err';status.textContent='Please complete every field with a valid email.';return}
+  send.disabled=true;status.className='';status.textContent='Sending…';
+  try{
+    const r=await fetch(form.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+    const d=await r.json();
+    if(!r.ok||!d.success)throw new Error(d.message||'failed');
+    status.className='ok';status.textContent="Thanks, your message is on its way. I'll reply soon.";
+    form.reset();
+  }catch(err){
+    status.className='err';status.textContent="Couldn't send from here. Please email mosesmutuma709@gmail.com.";
+  }finally{send.disabled=false}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#f-name,#f-email,#f-topic,#f-msg').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
